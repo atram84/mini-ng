@@ -1,0 +1,10 @@
+.panel {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 16px;
+  border: 1px solid #df3f3f;
+  border-radius: 8px;
+}
+input {
+  margin-right: 8px;
+}

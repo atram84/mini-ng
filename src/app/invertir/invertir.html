@@ -1,0 +1,37 @@
+<div class="container mt-4">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title mb-3">Invertir un array</h5>
+      <p class="text-muted">Escribe números separados por comas y pulsa <strong>Invertir</strong>.</p>
+
+      <!-- Input y botón -->
+      <div class="mb-3">
+        <label for="entrada" class="form-label">Números</label>
+        <input
+          id="entrada"
+          type="text"
+          class="form-control"
+          [(ngModel)]="entrada"
+          placeholder="Ej: 1, 2, 3, 4, 5"
+        />
+      </div>
+      <button class="btn btn-primary mb-3" (click)="onInvertirClick()">Invertir</button>
+
+      <!-- Mostrar entrada -->
+      <div *ngIf="entradaTokens.length" class="mb-3">
+        <h6 class="text-secondary">Entrada ({{ entradaTokens.length }})</h6>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge bg-light text-dark border" *ngFor="let t of entradaTokens">{{ t }}</span>
+        </div>
+      </div>
+
+      <!-- Mostrar resultado -->
+      <div *ngIf="resultado.length">
+        <h6 class="text-success">Resultado ({{ resultado.length }})</h6>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge bg-info text-dark" *ngFor="let n of resultado">{{ n }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

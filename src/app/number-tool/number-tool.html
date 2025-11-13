@@ -1,0 +1,56 @@
+<div class="container mt-5">
+  <div class="row g-4">
+
+    <!-- Doblar número -->
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title mb-3">Doblar un número</h3>
+          <input type="number" [(ngModel)]="n" class="form-control mb-2" />
+          <button class="btn btn-warning w-100" (click)="duplicar()">Doblar</button>
+          <p class="mt-2">Resultado: <strong>{{ resultado }}</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calcular primos -->
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title mb-3">Calcular primos</h3>
+          <input
+            type="text"
+            [(ngModel)]="inputArray"
+            class="form-control mb-2"
+            placeholder="Ej: 1,2,3,4,5,6,7"
+          />
+          <button class="btn btn-primary w-100" (click)="mostrarPrimos()">Calcular primos</button>
+          <p class="mt-2">
+            Primos: <span class="text-success">{{ primos.join(', ') }}</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+      <!-- Contar hasta n -->
+
+        <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title mb-3">Mostrar Numeros</h3>
+          <input
+            type="number"
+            [(ngModel)]="limite"
+            class="form-control mb-2"
+            placeholder="Ej: 8"
+          />
+          <button class="btn btn-primary w-100" (click)="contarHastaN()">Mostrar numeros</button>
+          <p class="mt-2">
+            numeros: <span class="text-success">{{ numeros.join('-') }}</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

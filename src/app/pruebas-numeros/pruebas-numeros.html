@@ -1,0 +1,73 @@
+<div class="container mt-5">
+  <div class="row g-4 justify-content-center">
+
+    <!-- 🟢 CARD 1: Contar pares -->
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow border-0 pretty-card">
+        <div class="card-body p-4">
+          <h3 class="card-title mb-3 text-gradient fw-bold">Contar pares</h3>
+          <p class="text-muted mb-4">
+            Escribe números separados por comas y pulsa “Contar pares”.
+            Ejemplo: <code>1,2,3,4,10</code>
+          </p>
+
+          <div class="input-group mb-3">
+          <input
+  type="text"
+  [(ngModel)]="inputArray"
+  class="form-control form-control-lg"
+  placeholder="Ej: 1,2,3,4,10"
+/>
+<button class="btn btn-primary btn-lg px-4 w-100" type="button" (click)="onContarClick()">
+  Contar pares
+</button>
+          </div>
+
+          <div class="result-box rounded-3 p-3 bg-light">
+            <span class="text-uppercase small text-muted">Pares encontrados</span>
+            <div class="display-6 fw-semibold mt-1">{{ contador }}</div>
+          </div>
+
+          <div class="d-flex align-items-center gap-2 mt-3 small text-muted">
+            <span class="badge bg-light text-dark border">O(n)</span>
+            <span>Recorremos el array una vez para contar pares.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🟡 CARD 2: Número más grande -->
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow border-0 pretty-card">
+        <div class="card-body p-4">
+          <h3 class="card-title mb-3">📏 Encontrar el número más grande</h3>
+          <p class="text-muted mb-4">
+            Introduce números separados por comas y pulsa “Mostrar número más grande”.
+          </p>
+
+          <input
+            type="text"
+            [(ngModel)]="inputMax"
+            class="form-control form-control-lg mb-3"
+            placeholder="Ej: 3,8,2,9,5"
+          />
+
+          <button class="btn btn-warning w-100 btn-lg" (click)="procesarMaximo()">
+            Mostrar número más grande
+          </button>
+
+          <div class="result-box rounded-3 p-3 bg-light mt-3">
+            <span class="text-uppercase small text-muted">Máximo encontrado</span>
+            <div class="display-6 fw-semibold mt-1 text-success">
+              {{ maximoNum }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+  </div>
+</div>
